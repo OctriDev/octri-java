@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.0
+
+- Error options take `requestId`, the id the caller was given for the request (such as its `X-Request-Id`), so the error can be found by it.
+
+## 1.2.1
+
+- Clarify README guidance for project-level Monitoring enablement, application-side
+  reporting consent, and `user.email` redaction. No runtime or API changes.
+
 ## 1.2.0
 
 - Direct identifiers are now redacted by key, the same way credentials are:

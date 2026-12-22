@@ -214,6 +214,8 @@ public final class Octri {
         public String path;
         /** HTTP status code the failed request ended with. */
         public Integer statusCode;
+        /** The id the caller was given for this request, such as its X-Request-Id. */
+        public String requestId;
         /**
          * Trace to file the error under, usually from {@link Octri#traceFromHeader(String)}.
          *
@@ -394,6 +396,7 @@ public final class Octri {
         put(payload, "method", value.method);
         put(payload, "path", value.path);
         put(payload, "statusCode", value.statusCode);
+        put(payload, "requestId", value.requestId);
         post(cfg, "/ingest", payload, (String) payload.get("eventId"));
     }
 

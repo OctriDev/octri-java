@@ -203,8 +203,8 @@ Redaction runs after your hook, so a hook cannot leak a credential by accident.
 
 ### More
 
-- [Documentation](https://docs.octri.dev/docs)
+- [Documentation](https://octri.dev/developers)
 - [Pricing](https://octri.dev/pricing)
-- [Changelog](https://docs.octri.dev/changelog)
+- [Changelog](https://github.com/octridev/octri-java/blob/main/CHANGELOG.md)
 
 MIT licensed.
